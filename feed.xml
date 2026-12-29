@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>ZeHua Lu — Mathematics preprints</title>
+<link>https://zehualu22.github.io/research.html</link>
+<description>New mathematical preprints by ZeHua Lu, with research summaries and links to manuscripts.</description>
+<language>en</language>
+<atom:link href="https://zehualu22.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A Square-Root Transition in the Typical Structure of Clique-Free Graphs</title>
+<link>https://zehualu22.github.io/papers/clique-free-graphs.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/clique-free-graphs.html</guid>
+<category>Extremal combinatorics</category>
+<description>As the forbidden clique grows, when does a typical graph without such a clique cease to be multipartite with one fewer part? The paper locates the transition and studies uniqueness of the partition.</description>
+<pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Interior vertices of the cube and strict majorities in union-closed families</title>
+<link>https://zehualu22.github.io/papers/union-closed-families.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/union-closed-families.html</guid>
+<category>Extremal combinatorics</category>
+<description>Counting interior vertices of the cube yields a sufficient density of 1/24 for a strict majority in a union-closed family, with an exception for families consisting of all unions of blocks of a partition.</description>
+<pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Norm orbits and two-column descent for diagonal Ramsey numbers</title>
+<link>https://zehualu22.github.io/papers/diagonal-ramsey.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/diagonal-ramsey.html</guid>
+<category>Extremal combinatorics</category>
+<description>The second edition raises the logarithmic coefficient in the normalized lower bound from 0.5002 to 5/6. The separate upper bound depends on the unproved Gaussian comparison in Hypothesis 12.3.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The least prime missing from a short product: A logarithmic exceptional set and the structure of extremal clusters</title>
+<link>https://zehualu22.github.io/papers/missing-prime.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/missing-prime.html</guid>
+<category>Number theory</category>
+<description>How large can the smallest prime absent from a short product be? This paper studies the exceptional set and the structure of clusters near the extremal bound.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Hilb–Quot and Chern filtrations for generic plane branches</title>
+<link>https://zehualu22.github.io/papers/plane-branches.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/plane-branches.html</guid>
+<category>Algebraic geometry</category>
+<description>This preprint compares the Hilb–Quot and Chern filtrations associated with generic plane branches.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Weak-field longitudinal susceptibility of three-dimensional random forests</title>
+<link>https://zehualu22.github.io/papers/random-forests.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/random-forests.html</guid>
+<category>Mathematical physics</category>
+<description>This preprint studies how longitudinal susceptibility in three-dimensional random forests behaves as the external field weakens.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Prime divisors of quotients of consecutive products and a problem of Erdős</title>
+<link>https://zehualu22.github.io/papers/erdos-686.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/erdos-686.html</guid>
+<category>Number theory</category>
+<description>Can every integer greater than one be written as a quotient of products over two disjoint intervals of equal length? This preprint gives negative answers to Erdős problem 686 and its square variant. The repository describes which parts are formalized in Lean 4.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The ratio limit for self-avoiding walks on the square lattice</title>
+<link>https://zehualu22.github.io/papers/self-avoiding-walks.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/self-avoiding-walks.html</guid>
+<category>Probability</category>
+<description>Let cₙ count the n-step self-avoiding walks from the origin on the square lattice. This preprint studies the limit of cₙ₊₁ / cₙ and its relation to the connective constant.</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Growth of the renewal function for square-lattice bridges</title>
+<link>https://zehualu22.github.io/papers/lattice-bridges.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/lattice-bridges.html</guid>
+<category>Probability</category>
+<description>The paper investigates the growth of the renewal function associated with bridges, a class of self-avoiding walks on the square lattice.</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Nine-vertex certificates and finite optimizers for Turán's tetrahedron problem</title>
+<link>https://zehualu22.github.io/papers/turan-tetrahedron.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/turan-tetrahedron.html</guid>
+<category>Extremal combinatorics</category>
+<description>A nine-vertex integer certificate gives an upper bound of 0.557073 for the Turán density of the tetrahedron. The conjectured value is 5/9.</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Balanced counterexamples to the Standard Simplex and Plurality is Stablest conjectures</title>
+<link>https://zehualu22.github.io/papers/balanced-counterexamples.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/balanced-counterexamples.html</guid>
+<category>Gaussian analysis and voting</category>
+<description>For a fixed positive correlation and sufficiently many labels, replacing one Gaussian score by a constant preserves balance and gives counterexamples to the Standard Simplex and Plurality is Stablest conjectures.</description>
+<pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Signed repunits and the Nagell–Ljunggren equation</title>
+<link>https://zehualu22.github.io/papers/signed-repunits.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/signed-repunits.html</guid>
+<category>Number theory</category>
+<description>This study of signed repunits gives a classification conditional on Hypothesis D. The results for short exponents and diagonal cases do not require that hypothesis.</description>
+<pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The three-cell standard simplex conjecture at positive correlation</title>
+<link>https://zehualu22.github.io/papers/three-cell-simplex.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/three-cell-simplex.html</guid>
+<category>Gaussian analysis and voting</category>
+<description>Which partition of Gaussian space into three sets of equal measure maximizes the chance that two correlated points fall in the same set? This preprint identifies the three sectors of angle 120° as optimal for every positive correlation and describes the equality cases.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Universal lower bounds for the lonely runner problem</title>
+<link>https://zehualu22.github.io/papers/lonely-runner.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/lonely-runner.html</guid>
+<category>Number theory</category>
+<description>For runners moving at distinct speeds around a circle, this preprint gives uniform lower bounds on separation and on the proportion of time each runner spends isolated.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Hilbert Functions and Low-Degree Coverings of Finite Sets of Integral Points</title>
+<link>https://zehualu22.github.io/papers/hilbert-coverings.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/hilbert-coverings.html</guid>
+<category>Number theory</category>
+<description>The rank of a polynomial evaluation matrix constrains the degrees and dimensions of varieties that can cover a finite set of integral points. The argument combines generic projections with interpolation in finite local algebras.</description>
+
+</item>
+</channel></rss>
