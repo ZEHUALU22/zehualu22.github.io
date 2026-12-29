@@ -68,19 +68,13 @@
 <description>The paper investigates the growth of the renewal function associated with bridges, a class of self-avoiding walks on the square lattice.</description>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 </item>
+<item><title>Symmetry Breaking and Phase Transitions in Gaussian Noise Stability</title><link>https://zehualu22.github.io/papers/balanced-counterexamples.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/balanced-counterexamples.html</guid><category>Gaussian analysis and voting</category><description>When does the regular simplex cease to maximize Gaussian noise stability? For many equal cells, this paper traces a sequence of transitions in which exceptional cells appear one at a time. It also studies the sharp asymptotic agreement probability and consequences for low-influence voting rules. Includes the earlier Zenodo paper on balanced counterexamples.</description><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate></item>
 <item>
 <title>Nine-vertex certificates and finite optimizers for Turán's tetrahedron problem</title>
 <link>https://zehualu22.github.io/papers/turan-tetrahedron.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/turan-tetrahedron.html</guid>
 <category>Extremal combinatorics</category>
 <description>A nine-vertex integer certificate gives an upper bound of 0.557073 for the Turán density of the tetrahedron. The conjectured value is 5/9.</description>
 <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-<title>Balanced counterexamples to the Standard Simplex and Plurality is Stablest conjectures</title>
-<link>https://zehualu22.github.io/papers/balanced-counterexamples.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/balanced-counterexamples.html</guid>
-<category>Gaussian analysis and voting</category>
-<description>For a fixed positive correlation and sufficiently many labels, replacing one Gaussian score by a constant preserves balance and gives counterexamples to the Standard Simplex and Plurality is Stablest conjectures.</description>
-<pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
 <title>Signed repunits and the Nagell–Ljunggren equation</title>
@@ -103,6 +97,9 @@
 <description>For runners moving at distinct speeds around a circle, this preprint gives uniform lower bounds on separation and on the proportion of time each runner spends isolated.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
 </item>
+<item><title>Counting and displacement of square-lattice self-avoiding walks</title><link>https://zehualu22.github.io/papers/counting-displacement.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/counting-displacement.html</guid><category>Probability</category><description>Counting how a bridge can fold back on itself gives a subpolynomial upper bound on the logarithmic correction to the number of walks. The paper also bounds the diameter of a typical walk and the error in the two-step ratio limit.</description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>A Constructive Lower Bound for the Growth Constant of Ternary Cap Sets</title><link>https://zehualu22.github.io/papers/ternary-cap-sets.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/ternary-cap-sets.html</guid><category>Extremal combinatorics</category><description>How fast can a set with no three distinct collinear points grow in a vector space over the field of three elements? A construction using parallel chains and a shared linear quotient gives a lower bound greater than 2.230431461 for the exponential growth constant.</description><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>Exact majority C-colourings of balanced Hamming graphs and grids</title><link>https://zehualu22.github.io/papers/majority-colourings.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/majority-colourings.html</guid><category>Extremal combinatorics</category><description>In a majority C-colouring, every vertex has at least half of its neighbours in its own class. This paper determines the maximum number of classes for balanced Hamming graphs of odd dimension and gives exact results for families of cylinders and tori.</description><pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate></item>
 <item>
 <title>Hilbert Functions and Low-Degree Coverings of Finite Sets of Integral Points</title>
 <link>https://zehualu22.github.io/papers/hilbert-coverings.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/hilbert-coverings.html</guid>
