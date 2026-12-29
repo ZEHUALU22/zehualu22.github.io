@@ -1,0 +1,59 @@
+name: Notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['**.html']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check deployment and submit URLs
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, subprocess, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+          host = 'zehualu22.github.io'
+          root = 'https://' + host + '/'
+          key = '90c62085e8384d258a55c70b7341cf7e'
+          before = os.getenv('BEFORE')
+          if before and before.strip('0'):
+              paths = subprocess.check_output(['git','diff','--no-renames','--name-only','-z',before,'HEAD','--','*.html']).decode().strip('\0').split('\0')
+              urls = [root + ('' if p == 'index.html' else urllib.parse.quote(p)) for p in paths if p]
+          else:
+              urls = [e.text for e in ET.parse('sitemap.xml').iterfind('.//{*}loc')]
+          if not urls:
+              raise SystemExit(0)
+          if not all(u.startswith(root) for u in urls):
+              raise ValueError('Unexpected site in sitemap')
+          for attempt in range(25):
+              try:
+                  with urllib.request.urlopen(root+key+'.txt',timeout=10) as r:
+                      assert r.read().decode().strip() == key
+                  with urllib.request.urlopen(root+'feed.xml',timeout=10) as r:
+                      assert ET.fromstring(r.read()).tag == 'rss'
+                  if not before or attempt >= 4:
+                      break
+              except Exception as exc:
+                  print('Waiting for Pages', exc)
+              time.sleep(15)
+          else:
+              raise RuntimeError('Site verification failed')
+          payload = json.dumps(dict(host=host,key=key,urlList=urls)).encode()
+          req = urllib.request.Request('https://api.indexnow.org/indexnow',payload,{'Content-Type':'application/json; charset=utf-8'})
+          with urllib.request.urlopen(req,timeout=30) as r:
+              msg = f'IndexNow HTTP {r.status} for {len(urls)} URLs'
+              print(msg)
+              pathlib.Path(os.environ['GITHUB_STEP_SUMMARY']).write_text(msg)
+          PY
