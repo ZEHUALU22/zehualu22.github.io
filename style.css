@@ -38,3 +38,19 @@ footer{margin-top:60px;padding:24px 0 42px;border-top:1px solid var(--rule);colo
 details{margin:26px 0}summary{cursor:pointer}pre{white-space:pre-wrap;font-size:14px}
 @media(max-width:760px){body{width:90%}header,nav,.links,.heading,footer{gap:15px}header{padding:16px 0}.brand{font-size:20px;gap:6px}.brand img{width:27px}nav a,.links a{font-size:14px}.hero{grid-template-columns:1fr;padding:38px 0;gap:24px}.hero p,.paper p{font-size:19px}figure{width:min(100%,390px);margin:auto}h2{font-size:31px}article{grid-template-columns:1fr auto;gap:10px}article div{grid-row:2;grid-column:1/-1}.paper{margin:40px 0}article span{font-size:13px}.heading{padding:20px 0}footer{margin-top:32px}}
 @media(max-width:410px){header nav{gap:12px}header nav a{font-size:13px}.brand{font-size:18px}}
+
+.guidebar{border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:12px 30px;padding:18px 0;font-size:16px;align-items:baseline}
+.guidebar strong{margin-right:auto}
+.guide{max-width:850px;margin:auto;overflow-wrap:anywhere}
+.guide .intro p,.guide section p{font:21px/1.58 Georgia,serif}
+.guide section{border-top:1px solid var(--rule);padding:36px 0 40px;scroll-margin-top:16px}
+.guide h2{font-size:clamp(28px,3vw,38px);margin:10px 0 20px}
+.guide section p+p{font:17px/1.7 system-ui,sans-serif}
+.sources{border-left:3px solid #9cb4df;padding-left:18px}
+.sources .links{margin-top:8px;gap:6px 20px}
+.toc{padding:20px 0 25px 22px;border-top:2px solid var(--ink);margin:0;line-height:1.95}
+.toc a,.guidebar a{text-decoration:none}
+.toc a:hover,.guidebar a:hover{text-decoration:underline}
+:lang(zh-Hans) .guide p{line-height:1.85;letter-spacing:.015em}
+html[lang=zh-Hans] .guide h2{font-size:clamp(25px,3vw,33px);line-height:1.4}
+@media(max-width:760px){.guide .intro p,.guide section p{font-size:18px}.guide section p+p,.toc{font-size:16px}.guidebar strong{width:100%}.guidebar{gap:10px 16px}.guide section{padding:28px 0}header nav{flex-wrap:wrap}article>a{white-space:normal}article{overflow-wrap:anywhere}}

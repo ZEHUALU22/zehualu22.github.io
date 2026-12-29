@@ -23,7 +23,7 @@
 <title>Norm orbits and two-column descent for diagonal Ramsey numbers</title>
 <link>https://zehualu22.github.io/papers/diagonal-ramsey.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/diagonal-ramsey.html</guid>
 <category>Extremal combinatorics</category>
-<description>The second edition raises the logarithmic coefficient in the normalized lower bound from 0.5002 to 5/6. The separate upper bound depends on the unproved Gaussian comparison in Hypothesis 12.3.</description>
+<description>With Lₖ = (√2/e) 2^(k/2), the second edition gives liminf (R(k,k)/Lₖ − k)/ln k ≥ 5/6 as k → ∞. The coefficient rises from 0.5002 to 5/6 while the leading term kLₖ stays the same. The lower bound is independent of Hypothesis 12.3. The separate upper bound limsup R(k,k)^(1/k) ≤ exp(1.07518) depends on that unproved joint Gaussian comparison.</description>
 <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
@@ -58,7 +58,7 @@
 <title>The ratio limit for self-avoiding walks on the square lattice</title>
 <link>https://zehualu22.github.io/papers/self-avoiding-walks.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/self-avoiding-walks.html</guid>
 <category>Probability</category>
-<description>Let cₙ count the n-step self-avoiding walks from the origin on the square lattice. This preprint studies the limit of cₙ₊₁ / cₙ and its relation to the connective constant.</description>
+<description>Let cₙ count n-step self-avoiding walks from the origin and let μ be the connective constant. The preprint gives a proof that cₙ₊₁ / cₙ → μ on the square lattice, using the companion bridge renewal estimate.</description>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
@@ -68,12 +68,12 @@
 <description>The paper investigates the growth of the renewal function associated with bridges, a class of self-avoiding walks on the square lattice.</description>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 </item>
-<item><title>Symmetry Breaking and Phase Transitions in Gaussian Noise Stability</title><link>https://zehualu22.github.io/papers/balanced-counterexamples.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/balanced-counterexamples.html</guid><category>Gaussian analysis and voting</category><description>When does the regular simplex cease to maximize Gaussian noise stability? For many equal cells, this paper traces a sequence of transitions in which exceptional cells appear one at a time. It also studies the sharp asymptotic agreement probability and consequences for low-influence voting rules. Includes the earlier Zenodo paper on balanced counterexamples.</description><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>Symmetry Breaking and Phase Transitions in Gaussian Noise Stability</title><link>https://zehualu22.github.io/papers/balanced-counterexamples.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/balanced-counterexamples.html</guid><category>Gaussian analysis and voting</category><description>For every fixed correlation 0 &lt; ρ &lt; 1 and sufficiently many equal cells, the preprint gives counterexamples to the Standard Simplex and Plurality is Stablest conjectures. It also locates the first transition at ρ ∼ log(2) / log log(m) as the number m of cells grows.</description><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate></item>
 <item>
 <title>Nine-vertex certificates and finite optimizers for Turán's tetrahedron problem</title>
 <link>https://zehualu22.github.io/papers/turan-tetrahedron.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/turan-tetrahedron.html</guid>
 <category>Extremal combinatorics</category>
-<description>A nine-vertex integer certificate gives an upper bound of 0.557073 for the Turán density of the tetrahedron. The conjectured value is 5/9.</description>
+<description>The preprint gives an upper bound of 0.557073 for the Turán density of the complete three-uniform hypergraph on four vertices. This leaves a gap of about 0.0015174 above the conjectured 5/9.</description>
 <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
@@ -87,7 +87,7 @@
 <title>The three-cell standard simplex conjecture at positive correlation</title>
 <link>https://zehualu22.github.io/papers/three-cell-simplex.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/three-cell-simplex.html</guid>
 <category>Gaussian analysis and voting</category>
-<description>Which partition of Gaussian space into three sets of equal measure maximizes the chance that two correlated points fall in the same set? This preprint identifies the three sectors of angle 120° as optimal for every positive correlation and describes the equality cases.</description>
+<description>For three equal Gaussian cells, the computer-assisted proof in this preprint identifies the unique maximizing partition for every 0 &lt; ρ &lt; 1, up to symmetries and null sets. Three 120° sectors meet at the origin and extend in all orthogonal directions.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
@@ -97,8 +97,8 @@
 <description>For runners moving at distinct speeds around a circle, this preprint gives uniform lower bounds on separation and on the proportion of time each runner spends isolated.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
 </item>
-<item><title>Counting and displacement of square-lattice self-avoiding walks</title><link>https://zehualu22.github.io/papers/counting-displacement.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/counting-displacement.html</guid><category>Probability</category><description>Counting how a bridge can fold back on itself gives a subpolynomial upper bound on the logarithmic correction to the number of walks. The paper also bounds the diameter of a typical walk and the error in the two-step ratio limit.</description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate></item>
-<item><title>A Constructive Lower Bound for the Growth Constant of Ternary Cap Sets</title><link>https://zehualu22.github.io/papers/ternary-cap-sets.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/ternary-cap-sets.html</guid><category>Extremal combinatorics</category><description>How fast can a set with no three distinct collinear points grow in a vector space over the field of three elements? A construction using parallel chains and a shared linear quotient gives a lower bound greater than 2.230431461 for the exponential growth constant.</description><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>Counting and displacement of square-lattice self-avoiding walks</title><link>https://zehualu22.github.io/papers/counting-displacement.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/counting-displacement.html</guid><category>Probability</category><description>The arXiv preprint bounds log(cₙ / μⁿ) by exp(C√(log n)) at every length n ≥ 2, improving the classical Hammersley–Welsh O(√n) bound on this logarithmic correction.</description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>A Constructive Lower Bound for the Growth Constant of Ternary Cap Sets</title><link>https://zehualu22.github.io/papers/ternary-cap-sets.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/ternary-cap-sets.html</guid><category>Extremal combinatorics</category><description>For subsets of the n-dimensional space over the field of three elements with no three distinct collinear points, the preprint gives a constructive lower bound Λ > 2.230431461 for the exponential growth constant.</description><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate></item>
 <item><title>Exact majority C-colourings of balanced Hamming graphs and grids</title><link>https://zehualu22.github.io/papers/majority-colourings.html</link><guid isPermaLink="true">https://zehualu22.github.io/papers/majority-colourings.html</guid><category>Extremal combinatorics</category><description>In a majority C-colouring, every vertex has at least half of its neighbours in its own class. This paper determines the maximum number of classes for balanced Hamming graphs of odd dimension and gives exact results for families of cylinders and tori.</description><pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate></item>
 <item>
 <title>Hilbert Functions and Low-Degree Coverings of Finite Sets of Integral Points</title>

@@ -1,0 +1,24 @@
+# ZeHua Lu (Zehua Lu) — Mathematics
+
+> Independent researcher in mathematics. ORCID 0009-0000-2307-5599. These are author summaries of preprints. The catalogue groups the earlier Gaussian counterexample with the longer phase transitions paper.
+
+## Author and catalogue
+
+- [Academic homepage](https://zehualu22.github.io/)
+- [ORCID](https://orcid.org/0009-0000-2307-5599)
+- [GitHub](https://github.com/ZEHUALU22)
+- [Selected results with assumptions and comparisons](https://zehualu22.github.io/results.html)
+- [中文研究概览](https://zehualu22.github.io/zh.html)
+- [Full preprint catalogue](https://zehualu22.github.io/research.html)
+- [Structured bibliography](https://zehualu22.github.io/publications.json)
+- [BibTeX](https://zehualu22.github.io/publications.bib)
+
+## Selected results
+
+- [Symmetry Breaking and Phase Transitions in Gaussian Noise Stability](https://zehualu22.github.io/papers/balanced-counterexamples.html) — For every fixed correlation 0 < ρ < 1 and sufficiently many equal cells, the preprint gives counterexamples to the Standard Simplex and Plurality is Stablest conjectures. It also locates the first transition at ρ ∼ log(2) / log log(m) as the number m of cells grows. 
+- [The three-cell standard simplex conjecture at positive correlation](https://zehualu22.github.io/papers/three-cell-simplex.html) — For three equal Gaussian cells, the computer-assisted proof in this preprint identifies the unique maximizing partition for every 0 < ρ < 1, up to symmetries and null sets. Three 120° sectors meet at the origin and extend in all orthogonal directions. 
+- [The ratio limit for self-avoiding walks on the square lattice](https://zehualu22.github.io/papers/self-avoiding-walks.html) — Let cₙ count n-step self-avoiding walks from the origin and let μ be the connective constant. The preprint gives a proof that cₙ₊₁ / cₙ → μ on the square lattice, using the companion bridge renewal estimate. 
+- [Counting and displacement of square-lattice self-avoiding walks](https://zehualu22.github.io/papers/counting-displacement.html) — The arXiv preprint bounds log(cₙ / μⁿ) by exp(C√(log n)) at every length n ≥ 2, improving the classical Hammersley–Welsh O(√n) bound on this logarithmic correction. 
+- [Norm orbits and two-column descent for diagonal Ramsey numbers](https://zehualu22.github.io/papers/diagonal-ramsey.html) — With Lₖ = (√2/e) 2^(k/2), the second edition gives liminf (R(k,k)/Lₖ − k)/ln k ≥ 5/6 as k → ∞. The coefficient rises from 0.5002 to 5/6 while the leading term kLₖ stays the same. The lower bound is independent of Hypothesis 12.3. The separate upper bound limsup R(k,k)^(1/k) ≤ exp(1.07518) depends on that unproved joint Gaussian comparison.
+- [Nine-vertex certificates and finite optimizers for Turán's tetrahedron problem](https://zehualu22.github.io/papers/turan-tetrahedron.html) — The preprint gives an upper bound of 0.557073 for the Turán density of the complete three-uniform hypergraph on four vertices. This leaves a gap of about 0.0015174 above the conjectured 5/9. 
+- [A Constructive Lower Bound for the Growth Constant of Ternary Cap Sets](https://zehualu22.github.io/papers/ternary-cap-sets.html) — For subsets of the n-dimensional space over the field of three elements with no three distinct collinear points, the preprint gives a constructive lower bound Λ > 2.230431461 for the exponential growth constant. 
